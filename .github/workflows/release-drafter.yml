@@ -19,4 +19,4 @@ jobs:
     # Computes the next CalVer version (YY.M.N, reusing the current draft's
     # sequence number) and runs release-drafter with it. Reads this repo's
     # .github/release-drafter.yml for the changelog categories.
-    uses: esphome/workflows/.github/workflows/draft-calver-release.yml@2026.11.2
+    uses: esphome/workflows/.github/workflows/draft-calver-release.yml@2026.12.3

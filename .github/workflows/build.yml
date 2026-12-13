@@ -29,7 +29,7 @@ jobs:
     # pull_request/workflow_dispatch it only builds. Both groups are built in
     # one call so the draft's pending warning is only removed once everything
     # is built.
-    uses: esphome/workflows/.github/workflows/build-to-draft-release.yml@2026.11.2
+    uses: esphome/workflows/.github/workflows/build-to-draft-release.yml@2026.12.3
     with:
       esphome-version: 2026.11.0
       groups: |

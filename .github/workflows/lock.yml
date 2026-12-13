@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   lock:
-    uses: esphome/workflows/.github/workflows/lock.yml@31d160e5f0ffa0ee65d5b27cb55c153d415f2abe  # 2026.10.2
+    uses: esphome/workflows/.github/workflows/lock.yml@d15f17137d75eb3dd525f0d06ba531f93687bffc  # 2026.12.3
     with:
       pr-close-days: 1
       issue-close-days: 1
