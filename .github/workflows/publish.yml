@@ -18,7 +18,7 @@ jobs:
     # https://firmware.esphome.io/ (beta always, production for
     # non-prerelease). This repository publishes to the root of the site, so
     # the directory is ".".
-    uses: esphome/workflows/.github/workflows/publish-firmware-to-r2.yml@2026.11.2
+    uses: esphome/workflows/.github/workflows/publish-firmware-to-r2.yml@2026.12.3
     with:
       directory: "."
     secrets: inherit
