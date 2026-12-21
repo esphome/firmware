@@ -24,7 +24,7 @@ jobs:
     name: Publish draft release
     # Patches the draft release's manifest assets with the final release
     # notes, then publishes it.
-    uses: esphome/workflows/.github/workflows/publish-draft-release.yml@2026.11.2
+    uses: esphome/workflows/.github/workflows/publish-draft-release.yml@2026.12.3
     with:
       tag: ${{ inputs.tag }}
     secrets: inherit
